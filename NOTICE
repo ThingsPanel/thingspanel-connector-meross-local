@@ -1,0 +1,5 @@
+ThingsPanel Meross connector.
+Original first-party adaptation of ThingsPanel Connector Kit service-go, SDK v1.1.0.
+ThingsPanel-owned SDK v1.1.0 has an affirmative Apache-2.0 license grant in the official SDK repository (LICENSE_SCOPE.md). Included copies preserve that grant and third-party notices.
+
+Protocol reference: albertogeniola/MerossIot (MIT, copyright 2018 Alberto Geniola) and krahabb/meross_lan (MIT). Facts referenced; no upstream implementation copied. See README pinned links.

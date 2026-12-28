@@ -1,0 +1,25 @@
+apiVersion: device-connector/v1alpha1
+kind: DeviceConnectorManifest
+metadata:
+  name: meross-local
+  displayName: "Meross 本地电量采集"
+  connectorKey: meross-local
+  version: "1.0.0"
+spec:
+  image: ghcr.io/thingspanel/thingspanel-connector-meross-local:v1.0.0
+  httpPort: 9001
+  healthCheckPath: /health
+  mqttTopicPrefix: "plugin/meross-local/"
+  deviceTypeSupport: direct
+  httpCallbacksEnabled: true
+  additionalInfo:
+    integration_kind: service_access
+  envVars:
+    LOG_LEVEL: "info"
+    SERVICE_SYNC_INTERVAL: "60s"
+    MEROSS_ALLOWED_IPS: ""
+  resources:
+    cpuRequest: "100m"
+    memoryRequest: "64Mi"
+    cpuLimit: "500m"
+    memoryLimit: "256Mi"

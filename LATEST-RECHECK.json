@@ -1,0 +1,13 @@
+{
+  "go_test": "PASS",
+  "go_vet": "PASS",
+  "local_amd64_health_form": "PASS",
+  "dual_arch_static": {
+    "amd64": "5b8b1b0015c3426a427ce9e422bcd64e437a07053f67ad99381fc87d3f2e5a08",
+    "arm64": "a6c85d7d4eab396ef0559c895d42e05b30b08440c69b6b1e5f8d43a451ca29a3"
+  },
+  "docker_image": "NOT BUILT",
+  "real_device": "NOT TESTED",
+  "remote_repository": "NOT CREATED",
+  "marketplace": "NOT SUBMITTED"
+}

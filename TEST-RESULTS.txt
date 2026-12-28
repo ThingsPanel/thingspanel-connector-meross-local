@@ -1,0 +1,20 @@
+=== RUN   TestReadAndDiscovery
+=== RUN   TestReadAndDiscovery/sign
+=== RUN   TestReadAndDiscovery/identity
+=== RUN   TestReadAndDiscovery/error
+=== RUN   TestReadAndDiscovery/nonce
+=== RUN   TestReadAndDiscovery/missing
+=== RUN   TestReadAndDiscovery/channel
+--- PASS: TestReadAndDiscovery (0.06s)
+    --- PASS: TestReadAndDiscovery/sign (0.00s)
+    --- PASS: TestReadAndDiscovery/identity (0.01s)
+    --- PASS: TestReadAndDiscovery/error (0.02s)
+    --- PASS: TestReadAndDiscovery/nonce (0.00s)
+    --- PASS: TestReadAndDiscovery/missing (0.00s)
+    --- PASS: TestReadAndDiscovery/channel (0.00s)
+=== RUN   TestAllowlist
+--- PASS: TestAllowlist (0.00s)
+PASS
+ok  	github.com/ThingsPanel/thingspanel-connector-meross-local	(cached)
+/tmp/meross-amd64: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, Go BuildID=TQLt3OxqmJdwz3mrFPLV/3D2WQHNeM1G2nAL6PtEL/WOARQF8vZwszDzzOX2wG/H3ISiT0aGr1s7O66HisY, with debug_info, not stripped
+/tmp/meross-arm64: ELF 64-bit LSB executable, ARM aarch64, version 1 (SYSV), statically linked, Go BuildID=gxZw54oVDJQltOdT5JvZ/APxBpWKtPi8h3US31X_B/H8j8LjBUMax4p-6oGDWj/4VWwzcZ4IoVIA6T6vKCg, with debug_info, not stripped

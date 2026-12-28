@@ -1,0 +1,27 @@
+{
+  "plugin_id": "meross-local",
+  "version": "1.0.0",
+  "category": "device",
+  "name": "Meross 局域网电力采集",
+  "summary": "通过授权的旧版 Meross LAN HTTP JSON 接口接入通道0的实时电压、电流和功率，不含控制。",
+  "repository_url": "https://github.com/ThingsPanel/thingspanel-connector-meross-local",
+  "documentation_url": "https://github.com/ThingsPanel/thingspanel-connector-meross-local/blob/main/README.md",
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "license": "Apache-2.0",
+  "content": {
+    "use_cases": [
+      "支持的旧版 Meross 插座实时用电监测"
+    ],
+    "prerequisites": [
+      "旧版 LAN HTTP JSON 固件支持 Appliance.Control.Electricity",
+      "运营配置 MEROSS_ALLOWED_IPS 指定数字私有IP；设备所有者拥有 UUID 和设备密钥。"
+    ],
+    "setup_steps": [
+      "填写本地地址、设备 UUID、合法设备密钥。",
+      "发现并绑定电力设备，核对 A、V、W。"
+    ]
+  }
+}
